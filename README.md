@@ -14,3 +14,7 @@ pip install -r requirements.txt
 
 - activation du venv : `.venv\Scripts\activate`
 - lancement du notebook : `marimo edit`
+
+# export en Markdown
+
+`marimo export md notebooks\unpivot.py -o static\unpivot.md`
